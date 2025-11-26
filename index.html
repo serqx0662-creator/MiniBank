@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Mini-Bank</title>
+</head>
+<body>
+
+
+<div class="container">
+
+    <h1>Мини Банк</h1>
+
+    <section>
+        <h2>Список клиентов</h2>
+        <ul id="clientsList" class="list"></ul>
+    </section>
+
+    <section>
+        <h2>Создать клиента</h2>
+        <form id="createForm" class="card">
+            <input type="text" id="newName" placeholder="Имя клиента">
+            <input type="number" id="newBalance" placeholder="Начальный баланс" value="0">
+            <button type="submit">Создать</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Пополнение / Снятие</h2>
+        <div class="card">
+            <select id="opClient"></select>
+            <input type="number" id="opAmount" placeholder="Сумма">
+            <div class="btn-row">
+                <button id="btnDeposit">Пополнить</button>
+                <button id="btnWithdraw" class="danger">Снять</button>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Перевод</h2>
+        <div class="card">
+            <select id="fromClient"></select>
+            <select id="toClient"></select>
+            <input type="number" id="transferAmount" placeholder="Сумма">
+            <button id="btnTransfer">Перевести</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>Удаление клиента</h2>
+        <div class="card">
+            <select id="deleteClient"></select>
+            <button id="btnDelete" class="danger">Удалить</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>История</h2>
+        <ul id="history" class="list"></ul>
+    </section>
+
+</div>
+
+
+<script src="./js/app.js"></script>
+</body>
+</html>
